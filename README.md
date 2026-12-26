@@ -83,10 +83,10 @@ More information introduced on my [**Notion Site**](https://liebenholz.notion.si
 ### 📚 Service Dev.
 <table>
   <tr>
-    <th width="25%">Project Title</th>
-    <th width="48%">Project Description</th>
-    <th width="15%">Organization</th>
-    <th width="12%">Notes</th>
+    <th width="20%">Project Title</th>
+    <th width="50%">Project Description</th>
+    <th width="20%">Organization</th>
+    <th width="10%">Notes</th>
   </tr>
   <tr>
     <td align="center"><a href="https://liebenholz.github.io/ohaasa-daily-discord/"><b>Ohaasa&nbsp;Discord&nbsp;Bot (2026)</b></a></td>
