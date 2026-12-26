@@ -81,21 +81,78 @@ More information introduced on my [**Notion Site**](https://liebenholz.notion.si
 ------
 ## Portfolios
 ### 📚 Service Dev.
-| Project Title | Project Description | Organization | Notes |
-| :-: | :-: | :-: | :-: |
-| [**Ohaasa Discord Bot (2026)**](https://liebenholz.github.io/ohaasa-daily-discord/) | Daily Horoscope based on from 'おは朝星占い' of Asahi Television, Pushing Ranks in Specific time and Messaging Details of Horoscopes which User Requested in Discord Channel. | - | [GitHub](https://github.com/liebenholz/ohaasa-daily-discord) [Notion](https://liebenholz.notion.site/isekai-ohaasa-discord-bot-qaa) |
-| **T-PREP (2025)** | AI-based Korean History Class Preparation Assisting System for School Teachers, Metadata-based Modular RAG, LangChain, and Prompt Engineering. INISW Academy Team Project | Korea University | [GitHub](https://github.com/INISW-6th) [Keynote](https://www.youtube.com/watch?v=HlQ_gdjHKdA) |
-| **Intelligent Live Streaming Chat Bot (2024)** | Making Test Version of Live Stream Chatbot with Fine-tuned Gemma as AfreecaTV(SOOP) Extension Program. Gemma Sprint Project, Google Machine Learning Bootcamp | Google for Developers Korea | [GitHub](https://github.com/liebenholz/GMLB2024) [Tutorial](https://www.youtube.com/watch?v=XMNsd_5_gYA) |
+<table>
+  <tr>
+    <th width="22%">Project Title</th>
+    <th width="43%">Project Description</th>
+    <th width="23%">Organization</th>
+    <th width="12%">Notes</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://liebenholz.github.io/ohaasa-daily-discord/"><b>Ohaasa&nbsp;Discord&nbsp;Bot (2026)</b></a></td>
+    <td align="center">Daily Horoscope based on from 'おは朝星占い' of Asahi Television, Pushing Ranks in Specific time and Messaging Details of Horoscopes which User Requested in Discord Channel.</td>
+    <td align="center">-</td>
+    <td align="center"><a href="https://github.com/liebenholz/ohaasa-daily-discord">GitHub</a><br><a href="https://liebenholz.notion.site/isekai-ohaasa-discord-bot-qaa">Notion</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>T-PREP&nbsp;(2025)</b></td>
+    <td align="center">AI-based Korean History Class Preparation Assisting System for School Teachers, Metadata-based Modular RAG, LangChain, and Prompt Engineering.<br>INISW Academy Team Project</td>
+    <td align="center">Korea University</td>
+    <td align="center"><a href="https://github.com/INISW-6th">GitHub</a><br><a href="https://www.youtube.com/watch?v=HlQ_gdjHKdA">Keynote</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Intelligent Live Streaming Chat&nbsp;Bot&nbsp;(2024)</b></td>
+    <td align="center">Making Test Version of Live Stream Chatbot with Fine-tuned Gemma as AfreecaTV(SOOP) Extension Program.<br>Gemma Sprint Project, Google Machine Learning Bootcamp</td>
+    <td align="center">Google for Developers Korea</td>
+    <td align="center"><a href="https://github.com/liebenholz/GMLB2024">GitHub</a><br><a href="https://www.youtube.com/watch?v=XMNsd_5_gYA">Tutorial</a></td>
+  </tr>
+</table>
 
 ### 🎮 Game Dev.
-| Project Title | Project Description | Role | Notes |
-| :-: | :-: | :-: | :-: |
-| **Project GDD (TBD)** | `Unity` 2D Platformer Adventure | `Solo Dev` |  |
-| [**Thorn Gambit (2026)**](https://thorn-gambit.pages.dev/) | `Web` Poker based Board Game | `Solo Dev` |  |
-| [**WMG (2026)**](https://wmg-play.pages.dev/) | `Web` Multiplayer Mini Game Platform | `Solo Dev` | [GitHub](https://github.com/liebenholz/web-mini-games) |
-| [**Era of the Dark (2024)**](https://youtu.be/rarDWn-Mdrc) | `Unreal5` Soulslike Single Player RPG<br>Kangwon Nat'l Univ. Capstone Design | `Team Leader` `Director` `Client Dev` | [GitHub](https://github.com/liebenholz/EOTD) [Report](https://drive.google.com/file/d/1XEbEbvLaEuZ___Co1uJv_oTW6LMTvXN0/view?usp=sharing) |
-| [**Arena Rumble (2023)**](https://youtu.be/TGwBppxJI_E) | `Unreal5` Listen Server based MOBA<br>K-DT Unreal Engine Bootcamp | `Director` `Game Design` `PM` `Tech Assistant` | [Review](https://velog.io/@liebenholz/arenarumble1) |
-| **The Range (2023)** | `Unreal5` FPS with Practice System<br>K-DT Unreal Engine Bootcamp | `Solo Dev` | [GitHub](https://github.com/liebenholz/Reserved_Forces) |
+<table>
+  <tr>
+    <th width="22%">Project Title</th>
+    <th width="43%">Project Description</th>
+    <th width="23%">Role</th>
+    <th width="12%">Notes</th>
+  </tr>
+  <tr>
+    <td align="center"><b>Project&nbsp;GDD&nbsp;(TBD)</b></td>
+    <td align="center"><code>Unity</code> 2D Platformer Adventure</td>
+    <td align="center"><code>Solo Dev</code></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://thorn-gambit.pages.dev/"><b>Thorn&nbsp;Gambit&nbsp;(2026)</b></a></td>
+    <td align="center"><code>Web</code> Poker based Board Game</td>
+    <td align="center"><code>Solo Dev</code></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://wmg-play.pages.dev/"><b>WMG&nbsp;(2026)</b></a></td>
+    <td align="center"><code>Web</code> Multiplayer Mini Game Platform</td>
+    <td align="center"><code>Solo Dev</code></td>
+    <td align="center"><a href="https://github.com/liebenholz/web-mini-games">GitHub</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://youtu.be/rarDWn-Mdrc"><b>Era&nbsp;of&nbsp;the&nbsp;Dark&nbsp;(2024)</b></a></td>
+    <td align="center"><code>Unreal5</code> Soulslike Single Player RPG<br>Kangwon Nat'l Univ. Capstone Design</td>
+    <td align="center"><code>Team&nbsp;Leader</code> <code>Director</code> <code>Client&nbsp;Dev</code></td>
+    <td align="center"><a href="https://github.com/liebenholz/EOTD">GitHub</a><br><a href="https://drive.google.com/file/d/1XEbEbvLaEuZ___Co1uJv_oTW6LMTvXN0/view?usp=sharing">Report</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://youtu.be/TGwBppxJI_E"><b>Arena&nbsp;Rumble&nbsp;(2023)</b></a></td>
+    <td align="center"><code>Unreal5</code> Listen Server based MOBA<br>K-DT Unreal Engine Bootcamp</td>
+    <td align="center"><code>Director</code> <code>Game&nbsp;Design</code> <code>PM</code> <code>Tech&nbsp;Assistant</code></td>
+    <td align="center"><a href="https://velog.io/@liebenholz/arenarumble1">Review</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>The&nbsp;Range&nbsp;(2023)</b></td>
+    <td align="center"><code>Unreal5</code> FPS with Practice System<br>K-DT Unreal Engine Bootcamp</td>
+    <td align="center"><code>Solo Dev</code></td>
+    <td align="center"><a href="https://github.com/liebenholz/Reserved_Forces">GitHub</a></td>
+  </tr>
+</table>
 
 ## Honors & Awards
 ### 📊 Data Analysis Competitions
