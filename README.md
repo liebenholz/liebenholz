@@ -88,13 +88,13 @@ More information introduced on my [**Notion Site**](https://liebenholz.notion.si
 | **Intelligent Live Streaming Chat Bot (2024)** | Making Test Version of Live Stream Chatbot with Fine-tuned Gemma as AfreecaTV(SOOP) Extension Program. Gemma Sprint Project, Google Machine Learning Bootcamp | Google for Developers Korea | [GitHub](https://github.com/liebenholz/GMLB2024) [Tutorial](https://www.youtube.com/watch?v=XMNsd_5_gYA) |
 
 ### 🎮 Game Dev.
-| Project Title | Project Description | Organization | Role | Notes |
-| :-: | :-: | :-: | :-: | :-: |
-| [**Thorn Gambit (2026)**](https://thorn-gambit.pages.dev/) | `Web` Poker based Board Game (1-4 Players) | - | `Design` `PM` `Client` `Server` `QA` |  |
-| [**WMG (2026)**](https://wmg-play.pages.dev/) | `Web` Multiplayer Mini Game Platform (2-12 Players) | - | `Design` `PM` `Client` `Server` `QA` | [GitHub](https://github.com/liebenholz/web-mini-games) |
-| [**Era of the Dark (2024)**](https://youtu.be/rarDWn-Mdrc) | `Unreal5` Soulslike Single Player Action RPG | Kangwon Nat'l Univ. Capstone Design Project | `Team Leader` `Director` `PM` `Client Dev` | [GitHub](https://github.com/liebenholz/EOTD) [Report](https://drive.google.com/file/d/1XEbEbvLaEuZ___Co1uJv_oTW6LMTvXN0/view?usp=sharing) |
-| [**Arena Rumble (2023)**](https://youtu.be/TGwBppxJI_E) | `Unreal5` Listen Server based MOBA | K-DT Unreal Engine Bootcamp | `Director` `Game Design` `PM` `Tech Assistant` | [Review](https://velog.io/@liebenholz/arenarumble1) |
-| **The Range (2023)** | `Unreal5` FPS Demo with Shooting Practice System | K-DT Unreal Engine Bootcamp | `Single Dev` | [GitHub](https://github.com/liebenholz/Reserved_Forces) |
+| Project Title | Project Description | Role | Notes |
+| :-: | :-: | :-: | :-: | 
+| [**Thorn Gambit (2026)**](https://thorn-gambit.pages.dev/) | `Web` Poker based Board Game | - | `Solo dev` |  |
+| [**WMG (2026)**](https://wmg-play.pages.dev/) | `Web` Multiplayer Mini Game Platform | - | `Solo dev` | [GitHub](https://github.com/liebenholz/web-mini-games) |
+| [**Era of the Dark (2024)**](https://youtu.be/rarDWn-Mdrc) | `Unreal5` Soulslike Single Player Action RPG<br>Kangwon Nat'l Univ. Capstone Design Project | `Team Leader` `Director` `PM` `Client Dev` | [GitHub](https://github.com/liebenholz/EOTD) [Report](https://drive.google.com/file/d/1XEbEbvLaEuZ___Co1uJv_oTW6LMTvXN0/view?usp=sharing) |
+| [**Arena Rumble (2023)**](https://youtu.be/TGwBppxJI_E) | `Unreal5` Listen Server based MOBA<br>K-DT Unreal Engine Bootcamp | `Director` `Game Design` `PM` `Tech Assistant` | [Review](https://velog.io/@liebenholz/arenarumble1) |
+| **The Range (2023)** | `Unreal5` FPS Demo with Shooting Practice System<br>K-DT Unreal Engine Bootcamp |  `Solo dev` | [GitHub](https://github.com/liebenholz/Reserved_Forces) |
 
 <!--
 ### 🎮 Personal Game Dev.
