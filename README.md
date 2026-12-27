@@ -126,7 +126,7 @@ More information introduced on my [**Notion Site**](https://liebenholz.notion.si
     <td align="center"><a href="https://thorn-gambit.pages.dev/"><b>Thorn&nbsp;Gambit&nbsp;(2026)</b></a></td>
     <td align="center"><code>Web</code> Poker based Board Game</td>
     <td align="center"><code>Solo Dev</code></td>
-    <td align="center"><a href="https://vaibe.win/p/620">Vaibe</a></td>
+    <td align="center"><a href="https://vaibe.win/p/620">VAIbe</a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://wmg-play.pages.dev/"><b>WMG&nbsp;(2026)</b></a></td>
