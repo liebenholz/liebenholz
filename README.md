@@ -83,9 +83,9 @@ More information introduced on my [**Notion Site**](https://liebenholz.notion.si
 ### 📚 Service Dev.
 <table>
   <tr>
-    <th width="20%">Project Title</th>
-    <th width="50%">Project Description</th>
-    <th width="20%">Organization</th>
+    <th width="18%">Project Title</th>
+    <th width="54%">Project Description</th>
+    <th width="18%">Organization</th>
     <th width="10%">Notes</th>
   </tr>
   <tr>
